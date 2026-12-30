@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Futuristic Palette: Deep Void & Cyber Neon -->
+    <color name="bg_main">#050505</color>
+    <color name="bg_card">#121212</color>
+    <color name="bg_card_highlight">#1E1E1E</color>
+
+    <color name="primaryColor">#00E5FF</color> <!-- Cyber Cyan -->
+    <color name="primaryLight">#80F0FF</color>
+    <color name="primaryDark">#00B8D4</color>
+
+    <color name="accentColor">#FF00E5</color> <!-- Neon Magenta -->
+    <color name="secondaryColor">#7000FF</color> <!-- Electric Purple -->
+
+    <!-- Status Colors -->
+    <color name="status_pending">#FFD600</color>
+    <color name="status_resolved">#00E676</color>
+    <color name="status_emergency">#FF1744</color>
+    <color name="status_working">#2979FF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#F0F0F0</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_muted">#606060</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvSOSTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Emergency SOS"
+        android:textColor="@color/status_emergency"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="32dp" />
+
+    <TextView
+        android:id="@+id/tvSOSDesc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Pressing the button below will instantly share your current location with emergency services and the internal safety committee."
+        android:textColor="@color/text_secondary"
+        android:textSize="15sp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSOSTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Outer Glow / Background Pulse -->
+    <View
+        android:id="@+id/viewSOSPulse"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:background="@drawable/sos_button_ripple"
+        app:layout_constraintTop_toTopOf="@id/btnSOS"
+        app:layout_constraintBottom_toBottomOf="@id/btnSOS"
+        app:layout_constraintStart_toStartOf="@id/btnSOS"
+        app:layout_constraintEnd_toEndOf="@id/btnSOS" />
+
+    <!-- Actual SOS Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSOS"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:text="SOS"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        app:backgroundTint="@color/status_emergency"
+        app:cornerRadius="100dp"
+        app:elevation="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSOSDesc"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_bias="0.4" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚠️ 24/7 Safety Support Active"
+        android:textColor="@color/status_pending"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

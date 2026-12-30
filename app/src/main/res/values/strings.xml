@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SmartGrievance</string>
+    <string-array name="complaint_categories">
+        <item>General Issues</item>
+        <item>Safety &amp; Harassment</item>
+        <item>Infrastructure</item>
+        <item>Academic Affairs</item>
+        <item>Hostel Issues</item>
+        <item>IT Support</item>
+    </string-array>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:title="Home"
+        android:icon="@drawable/ic_pro_home"/>
+
+    <item
+        android:id="@+id/nav_submit"
+        android:title="Submit"
+        android:icon="@drawable/ic_pro_report"/>
+
+    <item
+        android:id="@+id/nav_track"
+        android:title="Track"
+        android:icon="@drawable/ic_pro_archive"/>
+
+    <item
+        android:id="@+id/nav_sos"
+        android:title="SOS"
+        android:icon="@drawable/ic_pro_sos"/>
+
+    <item
+        android:id="@+id/nav_settings"
+        android:title="Settings"
+        android:icon="@drawable/ic_pro_settings"/>
+
+</menu>

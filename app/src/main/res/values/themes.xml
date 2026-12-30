@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SmartGrievance" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="android:windowBackground">@color/bg_main</item>
+        <item name="android:statusBarColor">@color/bg_main</item>
+    </style>
+
+    <style name="Theme.SmartGrievance" parent="Base.Theme.SmartGrievance" />
+
+    <style name="CircleImage" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Professional Bottom Nav Label Style -->
+    <style name="BottomNavLabelStyle">
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <!-- THEME OVERLAY: Definitively removes the M3 indicator pill and centers icons -->
+    <style name="BottomNavTheme" parent="ThemeOverlay.Material3.BottomNavigationView">
+        <item name="colorSecondaryContainer">@android:color/transparent</item>
+        <item name="colorOnSecondaryContainer">@android:color/transparent</item>
+        <item name="colorContainer">@android:color/transparent</item>
+    </style>
+
+</resources>
